@@ -147,6 +147,3 @@ are evaluated with frozen transforms and coefficients.
 ## Attribution
 
 See [docs/THIRD_PARTY.md](docs/THIRD_PARTY.md) for papers and external resources.
-OpenAI Codex assisted with implementation, debugging, and repository
-documentation. Numerical outputs derive from recorded experiments; the author
-is responsible for reviewing the submitted code.
