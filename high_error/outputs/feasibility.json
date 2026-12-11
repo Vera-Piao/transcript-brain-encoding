@@ -1,0 +1,37 @@
+[
+  {
+    "seed": 0,
+    "eligible_denominator": 2912,
+    "maximum_count": 2912,
+    "maximum_rate": 1.0,
+    "blocked_indices": []
+  },
+  {
+    "seed": 1,
+    "eligible_denominator": 2912,
+    "maximum_count": 2912,
+    "maximum_rate": 1.0,
+    "blocked_indices": []
+  },
+  {
+    "seed": 2,
+    "eligible_denominator": 2912,
+    "maximum_count": 2912,
+    "maximum_rate": 1.0,
+    "blocked_indices": []
+  },
+  {
+    "seed": 3,
+    "eligible_denominator": 2912,
+    "maximum_count": 2912,
+    "maximum_rate": 1.0,
+    "blocked_indices": []
+  },
+  {
+    "seed": 4,
+    "eligible_denominator": 2912,
+    "maximum_count": 2912,
+    "maximum_rate": 1.0,
+    "blocked_indices": []
+  }
+]

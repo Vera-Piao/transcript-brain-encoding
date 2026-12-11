@@ -1,0 +1,30 @@
+{
+  "penalties": [
+    1.0,
+    10.0,
+    100.0,
+    1000.0,
+    10000.0,
+    100000.0,
+    1000000.0
+  ],
+  "delays": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "pca_components": 32,
+  "pca_seed": 0,
+  "split_source": "reference/splits",
+  "models": [
+    "A",
+    "AL",
+    "G",
+    "T"
+  ],
+  "penalty_groups": [
+    "nuisance",
+    "all_stimulus"
+  ]
+}

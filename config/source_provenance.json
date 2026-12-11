@@ -1,0 +1,230 @@
+[
+  {
+    "source": "Milestone2/download_model_bold.py",
+    "submitted": "preprocessing/download_model_bold.py",
+    "source_sha256": "da6423360d02a175be899cd57954f6d91e871ad49e126dfa63603d074169950e",
+    "submitted_sha256": "da6423360d02a175be899cd57954f6d91e871ad49e126dfa63603d074169950e"
+  },
+  {
+    "source": "Milestone2/prepare_roi_inputs.py",
+    "submitted": "preprocessing/prepare_roi_inputs.py",
+    "source_sha256": "0547c6a43bc275752a7d676225af8b5226ba34102b42327a709690b8596775f7",
+    "submitted_sha256": "0547c6a43bc275752a7d676225af8b5226ba34102b42327a709690b8596775f7"
+  },
+  {
+    "source": "Milestone2/extract_roi_signals.py",
+    "submitted": "preprocessing/extract_roi_signals.py",
+    "source_sha256": "d6494f73dd6db292be06f2dee6710a1842d4f449cc161953a82fefd086c5d8cb",
+    "submitted_sha256": "d6494f73dd6db292be06f2dee6710a1842d4f449cc161953a82fefd086c5d8cb"
+  },
+  {
+    "source": "Milestone2/prepare_model_arrays.py",
+    "submitted": "preprocessing/prepare_model_arrays.py",
+    "source_sha256": "eed98d6270dbaff6267248803a32f9003d2ec1705536726774c872d07584beb6",
+    "submitted_sha256": "eed98d6270dbaff6267248803a32f9003d2ec1705536726774c872d07584beb6"
+  },
+  {
+    "source": "Milestone2/build_acoustic_features.py",
+    "submitted": "preprocessing/build_acoustic_features.py",
+    "source_sha256": "a44f2eebbf6e8c09ec54ba08bd40bb1a85701ac963697955664e476e820ebb2b",
+    "submitted_sha256": "a3af4d10f0aa65dc54165bd7791dd58ef661acbcbfc30ca9d66c8df5fa927c82"
+  },
+  {
+    "source": "Milestone2/build_lexical_features.py",
+    "submitted": "preprocessing/build_lexical_features.py",
+    "source_sha256": "9e3a02e849d24a7adff92f0d9fc33fde562452c5868f2e54d9cae6a41b1e6512",
+    "submitted_sha256": "9e3a02e849d24a7adff92f0d9fc33fde562452c5868f2e54d9cae6a41b1e6512"
+  },
+  {
+    "source": "Milestone2/build_glove_features.py",
+    "submitted": "preprocessing/build_glove_features.py",
+    "source_sha256": "0d09ae8f4290dc3ec85a41ba54df6d606b877206c54e482612adc80889f5a201",
+    "submitted_sha256": "0d09ae8f4290dc3ec85a41ba54df6d606b877206c54e482612adc80889f5a201"
+  },
+  {
+    "source": "Milestone2/build_gpt2_features.py",
+    "submitted": "preprocessing/build_gpt2_features.py",
+    "source_sha256": "31e70665e983d6cd4cc455360bffdea08edb2bd0c0adaa9c82e9b93b41ac01a4",
+    "submitted_sha256": "b3132fe2d46afdc349335f4ecd2c1f685bf05faa34885f4999526990e61f8552"
+  },
+  {
+    "source": "Milestone3/build_formal_embeddings.py",
+    "submitted": "reference/build_formal_embeddings.py",
+    "source_sha256": "3b7c2e34b7f29aeb07fd0370cc0c3ab54efbb64772313bdc66a7f3ce3d91d531",
+    "submitted_sha256": "a26f3b3c75d75f96913de39e83f1fef61d5ad8fde48032fb850818bb215659e0"
+  },
+  {
+    "source": "Milestone3/evaluate_formal.py",
+    "submitted": "reference/evaluate_formal.py",
+    "source_sha256": "f9156a60e35ebd8376575621167c173401f3e0df780f2929439c48a58d207721",
+    "submitted_sha256": "23a7fa2e26428b70930cb7c6712b5f4753353052538fbdda391123d2bdbf8926"
+  },
+  {
+    "source": "Milestone3/final_inference.py",
+    "submitted": "reference/final_inference.py",
+    "source_sha256": "e1e01617d18517d9793fa6ba21df62f39cb09b77581e47dc2f901d0b724db368",
+    "submitted_sha256": "e1e01617d18517d9793fa6ba21df62f39cb09b77581e47dc2f901d0b724db368"
+  },
+  {
+    "source": "Milestone3/make_final_splits.py",
+    "submitted": "reference/make_final_splits.py",
+    "source_sha256": "0e2db1a7c323d6899fa8b7bb5c7aa304a93eccb79db9e69202af357375c2b634",
+    "submitted_sha256": "5c0cf443c9202efdda01524763b242f30bffbf7e733272fad957553a9c06f534"
+  },
+  {
+    "source": "Milestone3/make_formal_corruptions.py",
+    "submitted": "reference/make_formal_corruptions.py",
+    "source_sha256": "737ad34c37837d01121a9404cd0f46b1369b4aa24763d8dc6162c5528ad11bdc",
+    "submitted_sha256": "87d5dbdb7b0220966654d7fd78a48767679a2810bb150aa90dc5f49a5eb70fdd"
+  },
+  {
+    "source": "Milestone3/plot_formal_results.py",
+    "submitted": "reference/plot_formal_results.py",
+    "source_sha256": "ae0e3cedb2dc94b0670275262be48352e2181347ede4656c7df33208c34a9d10",
+    "submitted_sha256": "ae0e3cedb2dc94b0670275262be48352e2181347ede4656c7df33208c34a9d10"
+  },
+  {
+    "source": "Milestone3/prepare_replacement_candidates.py",
+    "submitted": "reference/prepare_replacement_candidates.py",
+    "source_sha256": "3e68e425a899ff11ccaafe877776cd9a7f99ad59546431873d351dda7cfb491a",
+    "submitted_sha256": "cc818a7288938b6c2fcc8ac96ac3646cd592774ce06bb07cf6000e68a65a07a4"
+  },
+  {
+    "source": "Milestone3/summarize_uncertainty.py",
+    "submitted": "reference/summarize_uncertainty.py",
+    "source_sha256": "dc33c75774bf8833e117f2a21dea172ce08aef6d9c3c4dbed50e7270999562a2",
+    "submitted_sha256": "dc33c75774bf8833e117f2a21dea172ce08aef6d9c3c4dbed50e7270999562a2"
+  },
+  {
+    "source": "Milestone3/train_final_reference.py",
+    "submitted": "reference/train_final_reference.py",
+    "source_sha256": "b74a0a32750943143cca855f0d4866ad1a1ac577d130529b7ea0ba140c34823d",
+    "submitted_sha256": "b2f9d240ca6db5add131e4af8b9e0f95e6f23a7c693ae4c3f5764af174e948e6"
+  },
+  {
+    "source": "QwenExtension/build_qwen_reference.py",
+    "submitted": "qwen/build_qwen_reference.py",
+    "source_sha256": "f50a64efb706ece83dcd65c6f93a90c66a77f5a245db19b71e1af24f1776effd",
+    "submitted_sha256": "c7d3c48b604aa21f1a20017bb41ffd7344a3df45236b1607d005f335498ec4db"
+  },
+  {
+    "source": "QwenExtension/check_qwen_environment.py",
+    "submitted": "qwen/check_qwen_environment.py",
+    "source_sha256": "612404ba944447f8078f4819208212583ef400faa3b746cef6d4075209f6e21b",
+    "submitted_sha256": "612404ba944447f8078f4819208212583ef400faa3b746cef6d4075209f6e21b"
+  },
+  {
+    "source": "QwenExtension/check_qwen_single_windows.py",
+    "submitted": "qwen/check_qwen_single_windows.py",
+    "source_sha256": "30a970e3312faf125ac4e36c6874245893fa2db20b81384071c8f165621ea580",
+    "submitted_sha256": "3a2a966bb4c6e6eb6359e09ae083adafeacd1b1260a7e93b021a532dab602e7d"
+  },
+  {
+    "source": "QwenExtension/compare_qwen_reference.py",
+    "submitted": "qwen/compare_qwen_reference.py",
+    "source_sha256": "60b7005e04a15902880a95d544dfaa864021b82d6ad8aa8a3c8051b5a305ea47",
+    "submitted_sha256": "fca58327f3efd63419a34ed8dbd0417ae68530efed3c360591c6fdaeef9408ac"
+  },
+  {
+    "source": "QwenExtension/download_and_check_qwen.py",
+    "submitted": "qwen/download_and_check_qwen.py",
+    "source_sha256": "27533c1795fecf8dc430ee6d26ea1d588f00e61a8b5081ee1d4a323f34fec3f0",
+    "submitted_sha256": "27533c1795fecf8dc430ee6d26ea1d588f00e61a8b5081ee1d4a323f34fec3f0"
+  },
+  {
+    "source": "QwenExtension/prepare_qwen_alignment.py",
+    "submitted": "qwen/prepare_qwen_alignment.py",
+    "source_sha256": "11539a8a14f5ba738df3b1724c27ed82a999406dec070dfb692e13d89318b5a7",
+    "submitted_sha256": "c43e148cef8a31cf7672b082810fb3622a66ca754984e9cf8cb719e599b1619d"
+  },
+  {
+    "source": "QwenExtension/train_qwen_reference.py",
+    "submitted": "qwen/train_qwen_reference.py",
+    "source_sha256": "e6d204dd3ec5b48ff0110de2af6285ee3a5c8aa4c0cf9331a2a1cc58eb291c58",
+    "submitted_sha256": "d78c1ee334816eec2f29c7d4f142adeb1f46d92e9829fa4388adb405951eb659"
+  },
+  {
+    "source": "StressTests/make_stress_figure.py",
+    "submitted": "stress_tests/make_stress_figure.py",
+    "source_sha256": "59e04990d74da7e07d735067f2e4e03521371376feb8776e0355edc96869b6d9",
+    "submitted_sha256": "59e04990d74da7e07d735067f2e4e03521371376feb8776e0355edc96869b6d9"
+  },
+  {
+    "source": "StressTests/run_embedding_stress.py",
+    "submitted": "stress_tests/run_embedding_stress.py",
+    "source_sha256": "71d9a09ffb5d62f6001411d53c2e4c994d1b5ebc7cd4bff3f84d98fa7fadd809",
+    "submitted_sha256": "eb0e7c1a7d8ef187e3345d3b7b24362264ed74c544f7ced65916aa8ae226db82"
+  },
+  {
+    "source": "HighErrorExtension/build_high_embeddings.py",
+    "submitted": "high_error/build_high_embeddings.py",
+    "source_sha256": "ad08f43c6d0c05879251a508c78b79ad78368cd30cca98b0efc5e731776fc089",
+    "submitted_sha256": "4269239d6156fbba113cf5a49da6bdb9b19017ff5bbda2d85a7dcfe60a50f980"
+  },
+  {
+    "source": "HighErrorExtension/evaluate_high_rates.py",
+    "submitted": "high_error/evaluate_high_rates.py",
+    "source_sha256": "39f764c106b0cea42d07dc7e48cf1c227e4bfc058eb59548db99ad967ea6d0a3",
+    "submitted_sha256": "f8b6ee46b284f0fe8bb693149772039732132d4bc045ed66cd74df136c3c4a2a"
+  },
+  {
+    "source": "HighErrorExtension/make_high_corruptions.py",
+    "submitted": "high_error/make_high_corruptions.py",
+    "source_sha256": "7c5900ae42fe5154c2a5d3407e85228930b7c31eb63362d765191ed25fdb5ea6",
+    "submitted_sha256": "6914d94457877b8ab4d9fa3f1cfc68765ced9613d54fa48ad38fc82bd15e66ce"
+  },
+  {
+    "source": "HighErrorExtension/plot_high_rates.py",
+    "submitted": "high_error/plot_high_rates.py",
+    "source_sha256": "18f8484d6cb3d4b8ee2602c9851ab2f82ca0a7e214bdbe261284486ec85cf299",
+    "submitted_sha256": "18f8484d6cb3d4b8ee2602c9851ab2f82ca0a7e214bdbe261284486ec85cf299"
+  },
+  {
+    "source": "HighErrorExtension/verify_high_rates.py",
+    "submitted": "high_error/verify_high_rates.py",
+    "source_sha256": "edeb91f1f2850d3cee32c65eccf815c5e91648b8db8903c240bb5c18f1cf7be3",
+    "submitted_sha256": "d3bc1ad89914f764c3396b31c42bfe9610ddf8a58d2def9150dd142a5527eb54"
+  },
+  {
+    "source": "RQRevision/analyze_rqs.py",
+    "submitted": "final_analysis/analyze_rqs.py",
+    "source_sha256": "1e3cdf00317cda8b4bdb2e27c6e9267565730e850115864f83a0ca235bfc2ea2",
+    "submitted_sha256": "39b79062792bfb5d51ffd4c6aaf385eb8c38ff4096c69684b828d9cfdeb1e8d2"
+  },
+  {
+    "source": "RQRevision/build_noisy_lexical.py",
+    "submitted": "final_analysis/build_noisy_lexical.py",
+    "source_sha256": "895a061b34222a69d08c9e9fb78769e59ebc51caf539d5742957643d4acd02a7",
+    "submitted_sha256": "895a061b34222a69d08c9e9fb78769e59ebc51caf539d5742957643d4acd02a7"
+  },
+  {
+    "source": "RQRevision/common.py",
+    "submitted": "final_analysis/common.py",
+    "source_sha256": "cec4f5de6c729ebb2ebab100c44928e896b001600d54f1aa4ce77f40084fb743",
+    "submitted_sha256": "a93b6f59b072a69f3e8004817163a3c26a2808c9283d939f47adbc3b0c8c8d52"
+  },
+  {
+    "source": "RQRevision/evaluate_pathways.py",
+    "submitted": "final_analysis/evaluate_pathways.py",
+    "source_sha256": "42e3a1b8e8bf89eb9a3ff73125996f02d962b4ceb18d83821abbde93d0e6f9de",
+    "submitted_sha256": "acc5cbc89c20586a2e346b06d8a215ceaad46a93ed778d7fe4395fb0eece0f8b"
+  },
+  {
+    "source": "RQRevision/plot_results.py",
+    "submitted": "final_analysis/plot_results.py",
+    "source_sha256": "da856d586436a7f26a53c13e25d4fa0dd9173251717d860928e8d453434234c7",
+    "submitted_sha256": "3cf5c19b032dfc71204fc708d2e2778bed05c0101b05caf96d85697eea1eefb9"
+  },
+  {
+    "source": "RQRevision/train_separate.py",
+    "submitted": "final_analysis/train_separate.py",
+    "source_sha256": "e02ecd0e0c4932c3c4860aaafdb27abd2a6e05d7fc631d194db8bc439c83bf6c",
+    "submitted_sha256": "e02ecd0e0c4932c3c4860aaafdb27abd2a6e05d7fc631d194db8bc439c83bf6c"
+  },
+  {
+    "source": "RQRevision/verify_results.py",
+    "submitted": "final_analysis/verify_results.py",
+    "source_sha256": "f011c812f67d271cea9f0aa05da7364e68188186a5b4d4df5f471db187622a1f",
+    "submitted_sha256": "db9d37f50a2a24c8e6d036ecb681c8234d5c88b578f18cdae5b46bd1ac73f01d"
+  }
+]

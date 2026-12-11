@@ -1,0 +1,9 @@
+model,roi,supported_crossing,first_tested_rate,previous_tested_rate,timed_word_rate
+G,left_AG,False,,,
+G,left_Heschl,False,,,
+G,left_pMTG,False,,,
+G,right_Heschl,False,,,
+T,left_AG,False,,,
+T,left_Heschl,False,,,
+T,left_pMTG,False,,,
+T,right_Heschl,False,,,

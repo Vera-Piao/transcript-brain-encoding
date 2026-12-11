@@ -1,0 +1,21 @@
+{
+  "status": "Exploratory extension fixed before viewing high-rate results; earlier 5%/15% results already known",
+  "models": ["G", "T"],
+  "selection": "Original random-position strategy only, five original seeds 0..4",
+  "rates": [0.30, 0.50, 0.75, "highest_feasible"],
+  "eligible_denominator": 2912,
+  "timed_word_denominator": 3309,
+  "maximum_rule": "Attempt all 2912 positions using original candidate pools and full-text token compatibility. Report any infeasible positions explicitly without changing denominator.",
+  "nesting": "Keep original 15%-manifest positions and replacements exactly. Continue original random ordering, using an independent fixed continuation RNG for new replacement choices. Higher-rate positions and replacement choices are nested.",
+  "candidate_rules": "Reuse existing reference-POS/fine-tag, lemma, length, frequency, case and GloVe coverage rules. Preserve full-text GPT-2 word token counts and outside-replacement token identities.",
+  "held_fixed": ["Original audio", "Acoustic and lexical controls", "Confounds and BOLD", "Temporal splits", "PCA", "Scalers", "Encoding coefficients", "GPT-2 revision, layer 8, last subword, 32-token context, FP32 MPS, batch 16"],
+  "primary_estimate": "Participant seed-averaged paired predictive R2 loss against original transcript, for each model/ROI/rate",
+  "operational_failure_margin": "Mean participant relative test MSE increase of 10% over reference. Exploratory operational convention, not a neuroscience-validated clinical or scientific failure boundary.",
+  "threshold_rule": "Report first tested rate with mean relative MSE increase above 0.10 and Holm-adjusted one-sided evidence against mean <=0.10. Otherwise no supported crossing in tested range. A crossing brackets a tested interval, not a precise universal threshold.",
+  "inference": "Include original 5%/15% and four new rates: 48 one-sided R2-deterioration tests and 48 one-sided relative-MSE-above-margin tests; Holm over all 96. Also report pointwise 95% bootstrap mean intervals and participant medians. Shared participant signs, 99999 draws; bootstrap 20000 resamples. Conditional on one story and five realized seeds.",
+  "signflip_seed": 20261216,
+  "bootstrap_seed": 20261217,
+  "continuation_rng": "SeedSequence([20261216, seed, 2]); original ordering SeedSequence([20261204, seed, 0])",
+  "exclusions": "None; retain all 21 participants",
+  "scope_limit": "Synthetic substitutions in the embedding feature path only. No insertions, deletions, or lexical-feature updates. No claim about human processing or general language-brain alignment robustness."
+}

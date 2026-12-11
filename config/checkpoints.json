@@ -1,0 +1,40 @@
+{
+  "dataset": "Narratives Tunnel (OpenNeuro ds002345)",
+  "dataset_doi": "10.18112/openneuro.ds002345.v1.1.4",
+  "dataset_commit": "6c066679613024cb53906252d5c35d14b9fc8cbd",
+  "stimuli_commit": "b746e33d1f7b0007e9bb2ff7514595de9a19e8b6",
+  "gentle_commit": "748a522d8ea9bcbe653a523350450e568291eee7",
+  "fmriprep_commit": "b6435a9e4445b971be717d059d4a398d64a42354",
+  "gpt2": {
+    "model": "openai-community/gpt2",
+    "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e"
+  },
+  "qwen": {
+    "model": "Qwen/Qwen3-1.7B-Base",
+    "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1"
+  },
+  "glove_sha256": "a12599d41e3589c7160be27fffe5b0080eccd0f0c75f46666c59f90188093c40",
+  "subjects": [
+    "001",
+    "005",
+    "022",
+    "025",
+    "026",
+    "041",
+    "052",
+    "053",
+    "055",
+    "056",
+    "057",
+    "058",
+    "059",
+    "060",
+    "061",
+    "062",
+    "063",
+    "064",
+    "065",
+    "066",
+    "069"
+  ]
+}

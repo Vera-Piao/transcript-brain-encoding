@@ -1,0 +1,24 @@
+{
+  "status": "Exploratory RQ revision specified after earlier results, before new separate-group fits or lexical-path outcomes",
+  "scope": "Narratives Tunnel, original 21 participants, four anatomical ROIs, identical saved outer and inner splits",
+  "RQ1": "Incremental original-transcript held-out predictive value beyond nuisance + acoustic + lexical controls; G, T, Q under shared and separate stimulus regularization",
+  "RQ2": "Total loss and matched-baseline incremental value under embedding-only, lexical-only, and joint corruption; G/T, original random substitutions, 5 seeds at nominal 5,15,30,50,75,100 percent of eligible positions",
+  "RQ3": "Paired sensitivity of clean incremental value and joint-error response to shared versus separate stimulus penalties",
+  "penalty_grid": [1,10,100,1000,10000,100000,1000000],
+  "shared": "Original frozen models, nuisance vs all stimulus; original AL baseline",
+  "separate": "Nuisance, acoustic+lexical, and embedding groups; 7 x 7 x (7 finite embedding penalties + exact embedding exclusion) = 392 candidates. Per-ROI inner pooled squared error selects candidates. Off candidate first for exact ties. No BOLD test selection.",
+  "fixed": "Original LM checkpoints, layers, contexts, word vectors, 32-component train-only PCA, delays 2..5 TRs, training-only scaling, censoring, timing, splits, target and metrics",
+  "lexical_update": "Recompute mean alphabetic word length and mean Zipf frequency from each saved word_sequence, preserving original timestamps, word counts, phoneme-onset counts and feature dimensions. No forced realignment, LM inference or downloads.",
+  "baseline_matching": "Embedding-only uses clean AL; lexical-only and joint use the original clean-trained AL model evaluated on the matching noisy lexical features. Same AL baseline for both regularization schemes.",
+  "fitting": "Clean reference only; perturbation evaluation freezes all fitted objects",
+  "primary_contrasts": {
+    "RQ1": "24 two-sided clean embedding increments (2 schemes x 3 LMs x 4 ROIs)",
+    "RQ2": "48 maximum-rate contrasts: joint R2 loss, joint change in matched-baseline embedding gain, and joint minus embedding-only R2 loss (3 x 2 schemes x 2 LMs x 4 ROIs)",
+    "RQ3": "20 method contrasts: separate minus shared clean R2 (3 LMs x 4 ROIs), and separate minus shared maximum-rate joint loss (2 LMs x 4 ROIs). The clean method contrast also equals the change in clean increment because baseline is common."
+  },
+  "inference": "One new global Holm family over all 92 fixed two-sided contrasts; 99999 shared participant sign flips assuming symmetric paired differences under zero-mean null. 20000 participant-bootstrap resamples, pointwise 95% mean intervals. Average seeds within participant first. Dose curves descriptive. Previously seen outcomes make this exploratory, not confirmatory.",
+  "signflip_seed": 20261218,
+  "bootstrap_seed": 20261219,
+  "quality_sensitivity": "Primary sample retains all 21. Descriptive pMTG sensitivity excluding previously flagged sub-057 and sub-064; no performance-based exclusion or new p-value selection.",
+  "limits": "No general robustness or unique neural-semantic variance claim. No Qwen transcript-corruption experiment."
+}
